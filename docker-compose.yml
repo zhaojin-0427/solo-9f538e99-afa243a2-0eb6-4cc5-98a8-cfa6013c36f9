@@ -1,7 +1,7 @@
 services:
   stage-manager:
     build: .
-    image: stage-manager-cue-service:1.0.0
+    image: stage-manager-cue-service:1.1.0
     container_name: stage-manager-cue
     ports:
       - "8000:8000"
